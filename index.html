@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SRA Gym | Pune's Premier Strength & Conditioning Center</title>
+    <!-- Meta Tags for SEO -->
+    <meta name="description" content="Push your limits at SRA Gym. Pune's premier high-energy gym with branches in Saswad & Undri. Explore certified trainers, strength coaching, CrossFit, and premium membership plans.">
+    <meta name="keywords" content="SRA Gym, Gym in Pune, Gym in Saswad, Gym in Undri, Waghire College Gym, Fitness Center Pune, Personal Trainer Pune, CrossFit Pune">
+    <meta name="author" content="SRA Gym">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://sragym.com/">
+    <meta property="og:title" content="SRA Gym | Pune's Premier Strength & Conditioning Center">
+    <meta property="og:description" content="Push your limits at SRA Gym. Saswad & Undri branches. Modern equipment, elite coaching.">
+    <meta property="og:image" content="./assets/logo.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="SRA Gym | Pune's Premier Strength & Conditioning Center">
+    <meta property="twitter:description" content="Push your limits at SRA Gym. Saswad & Undri branches. Modern equipment, elite coaching.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Sticky Navigation Header -->
+    <header class="main-header" id="mainHeader">
+        <div class="nav-container">
+            <a href="#hero" class="logo-link">
+                <img src="./assets/logo.png" alt="SRA Gym Logo" class="nav-logo" id="navLogo">
+                <span class="logo-text">SRA <span class="logo-subtext">GYM</span></span>
+            </a>
+            
+            <button class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Toggle Navigation Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="#hero" class="nav-item active">Home</a></li>
+                    <li><a href="#about" class="nav-item">About</a></li>
+                    <li><a href="#branches" class="nav-item">Branches</a></li>
+                    <li><a href="#programs" class="nav-item">Programs</a></li>
+                    <li><a href="#trainers" class="nav-item">Trainers</a></li>
+                    <li><a href="#pricing" class="nav-item">Membership</a></li>
+                    <li><a href="#gallery" class="nav-item">Gallery</a></li>
+                    <li><a href="#testimonials" class="nav-item">Testimonials</a></li>
+                    <li><a href="#contact" class="nav-item contact-btn">Join Now</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content-wrapper">
+            <div class="hero-logo-box fade-in">
+                <img src="./assets/logo.png" alt="SRA Gym Logo" class="hero-logo">
+            </div>
+            <h1 class="hero-title fade-in">BUILT DIFFERENT</h1>
+            <p class="hero-tagline fade-in">Stop wishing. Start doing. Train with the raw energy of Pune's premium strength &amp; conditioning center.</p>
+            <div class="hero-ctas fade-in">
+                <a href="#contact" class="btn btn-gold btn-large">JOIN SRA NOW</a>
+                <a href="#branches" class="btn btn-outline btn-large">EXPLORE BRANCHES</a>
+            </div>
+        </div>
+        <div class="scroll-down-indicator">
+            <a href="#about" aria-label="Scroll Down">
+                <i class="fa-solid fa-chevron-down"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section scroll-reveal" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text-content">
+                    <span class="section-subtitle gold-text">OUR STORY & PHILOSOPHY</span>
+                    <h2 class="section-title text-white">PUSH YOUR LIMITS. TRAIN LIKE A BEAST.</h2>
+                    <div class="accent-underline"></div>
+                    <p class="about-p">SRA Gym is not a soft wellness spa. It is a modern, high-energy powerhouse created for people who want results. We deliver an intense, gritty, and premium environment designed to challenge your limits and transform your physique.</p>
+                    <p class="about-p">Our state-of-the-art facilities in Pune combine raw heavyweight lifting with scientific sports conditioning. Whether your goal is fat loss, athletic power, or packing on pure muscle, SRA is where the work gets done.</p>
+                    
+                    <div class="about-stats-grid">
+                        <div class="stat-card">
+                            <span class="stat-num">2</span>
+                            <span class="stat-label">Elite Branches</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-num">15+</span>
+                            <span class="stat-label">Expert Trainers</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-num">1000+</span>
+                            <span class="stat-label">Members Transformed</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-media">
+                    <div class="about-image-wrapper">
+                        <img src="./assets/trainer-concentration-curl.jpg" alt="Training at SRA Gym" class="about-img">
+                        <div class="image-frame-accent"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Branches Section -->
+    <section class="branches-section scroll-reveal" id="branches">
+        <div class="diagonal-divider-top"></div>
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="section-subtitle gold-text">OUR LOCATIONS</span>
+                <h2 class="section-title text-white">CHOOSE YOUR BATTLEGROUND</h2>
+                <div class="accent-underline center"></div>
+                <p class="section-desc max-w-600">SRA Gym operates two premium facilities in Pune. Both feature high-end equipment, professional trainers, and high-energy music.</p>
+            </div>
+            
+            <div class="branches-grid">
+                <!-- Saswad Branch -->
+                <div class="branch-card hover-glow">
+                    <div class="branch-img-wrapper">
+                        <img src="./assets/trainer-barbell-upright.jpg" alt="SRA Gym Saswad Branch" class="branch-card-img">
+                        <div class="branch-tag">Saswad</div>
+                    </div>
+                    <div class="branch-card-body">
+                        <h3 class="branch-name text-white">SRA Gym – Saswad</h3>
+                        <p class="branch-address"><i class="fa-solid fa-location-dot gold-text"></i> Near Waghire College, Saswad, Pune, Maharashtra 412301</p>
+                        <div class="branch-timings">
+                            <h4 class="timings-title text-white"><i class="fa-regular fa-clock gold-text"></i> Operating Hours</h4>
+                            <p>Monday – Saturday: 5:30 AM – 10:30 PM</p>
+                            <p>Sunday: 7:00 AM – 12:00 PM</p>
+                        </div>
+                        <div class="branch-actions">
+                            <a href="https://maps.google.com/?q=Waghire+College+Saswad+Pune" target="_blank" rel="noopener" class="btn btn-gold btn-full"><i class="fa-solid fa-map-location-dot"></i> Get Directions</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Undri Branch -->
+                <div class="branch-card hover-glow">
+                    <div class="branch-img-wrapper">
+                        <img src="./assets/branch-undri.jpg" alt="SRA Gym Undri Branch" class="branch-card-img">
+                        <div class="branch-tag">Undri</div>
+                    </div>
+                    <div class="branch-card-body">
+                        <h3 class="branch-name text-white">SRA Gym – Undri</h3>
+                        <p class="branch-address"><i class="fa-solid fa-location-dot gold-text"></i> Near Undri Chowk, Undri, Pune, Maharashtra 411060</p>
+                        <div class="branch-timings">
+                            <h4 class="timings-title text-white"><i class="fa-regular fa-clock gold-text"></i> Operating Hours</h4>
+                            <p>Monday – Saturday: 5:30 AM – 10:30 PM</p>
+                            <p>Sunday: 7:00 AM – 12:00 PM</p>
+                        </div>
+                        <div class="branch-actions">
+                            <a href="https://maps.google.com/?q=Undri+Chowk+Pune" target="_blank" rel="noopener" class="btn btn-gold btn-full"><i class="fa-solid fa-map-location-dot"></i> Get Directions</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="diagonal-divider-bottom"></div>
+    </section>
+
+    <!-- Programs / Services Section -->
+    <section class="programs-section scroll-reveal" id="programs">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="section-subtitle gold-text">WHAT WE DO</span>
+                <h2 class="section-title text-white">SRA DISCIPLINES</h2>
+                <div class="accent-underline center"></div>
+                <p class="section-desc max-w-600">Engineered to push your performance. We specialize in hard-hitting fitness programs designed for rapid results.</p>
+            </div>
+
+            <div class="programs-grid">
+                <!-- Program 1 -->
+                <div class="program-card">
+                    <div class="program-icon-box">
+                        <i class="fa-solid fa-dumbbell"></i>
+                    </div>
+                    <h3 class="program-title text-white">Strength Training</h3>
+                    <p class="program-desc">From compound lifting to targeted hypertrophy. Access top-tier barbell racks, heavy plate loading, and structural coaching.</p>
+                </div>
+
+                <!-- Program 2 -->
+                <div class="program-card">
+                    <div class="program-icon-box">
+                        <i class="fa-solid fa-heart-pulse"></i>
+                    </div>
+                    <h3 class="program-title text-white">Cardio Conditioning</h3>
+                    <p class="program-desc">High-performance treadmills, rowers, and assault bikes configured to shock your cardiovascular capacity and shred body fat.</p>
+                </div>
+
+                <!-- Program 3 -->
+                <div class="program-card">
+                    <div class="program-icon-box">
+                        <i class="fa-solid fa-fire"></i>
+                    </div>
+                    <h3 class="program-title text-white">CrossFit & HIIT</h3>
+                    <p class="program-desc">Functional fitness routines, kettlebell circuits, and sled pulls designed to develop explosive strength and endurance.</p>
+                </div>
+
+                <!-- Program 4 -->
+                <div class="program-card">
+                    <div class="program-icon-box">
+                        <i class="fa-solid fa-user-shield"></i>
+                    </div>
+                    <h3 class="program-title text-white">Personal Training</h3>
+                    <p class="program-desc">1-on-1 instruction with certified coaches who detail your form, force progression, and hold you accountable daily.</p>
+                </div>
+
+                <!-- Program 5 -->
+                <div class="program-card">
+                    <div class="program-icon-box">
+                        <i class="fa-solid fa-users"></i>
+                    </div>
+                    <h3 class="program-title text-white">Zumba & Group Classes</h3>
+                    <p class="program-desc">High-energy fitness beats, dance steps, and intense group community workouts that keep you burning calories with a smile.</p>
+                </div>
+
+                <!-- Program 6 -->
+                <div class="program-card">
+                    <div class="program-icon-box">
+                        <i class="fa-solid fa-apple-whole"></i>
+                    </div>
+                    <h3 class="program-title text-white">Nutrition Coaching</h3>
+                    <p class="program-desc">Custom macronutrient profiling, diet scheduling, and supplement consultation tailored to fuel workouts and accelerate recovery.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trainers Section -->
+    <section class="trainers-section scroll-reveal" id="trainers">
+        <div class="diagonal-divider-top"></div>
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="section-subtitle gold-text">ELITE TEAM</span>
+                <h2 class="section-title text-white">COACHES OF IRON</h2>
+                <div class="accent-underline center"></div>
+                <p class="section-desc max-w-600">Our certified training roster does not stand around. We instruct, support, and drag you past your self-imposed limits.</p>
+            </div>
+
+            <div class="trainers-grid">
+                <!-- Trainer 1 -->
+                <div class="trainer-card">
+                    <div class="trainer-img-box">
+                        <img src="./assets/trainer-dumbbell-row.jpg" alt="Suraj Pardeshi - SRA Gym Trainer" class="trainer-img">
+                        <div class="trainer-socials">
+                            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                        </div>
+                    </div>
+                    <div class="trainer-info">
+                        <h3 class="trainer-name text-white">Suraj Pardeshi</h3>
+                        <span class="trainer-role gold-text">Head Strength Coach</span>
+                        <p class="trainer-bio">10+ years coaching powerlifters. Specialized in compound barbell movement and mechanical correction.</p>
+                    </div>
+                </div>
+
+                <!-- Trainer 2 -->
+                <div class="trainer-card">
+                    <div class="trainer-img-box">
+                        <img src="https://images.unsplash.com/photo-1548690312-e3b507d8c110?q=80&w=600" alt="Priya Sharma - SRA Gym Trainer" class="trainer-img">
+                        <div class="trainer-socials">
+                            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                        </div>
+                    </div>
+                    <div class="trainer-info">
+                        <h3 class="trainer-name text-white">Priya Sharma</h3>
+                        <span class="trainer-role gold-text">CrossFit & HIIT Specialist</span>
+                        <p class="trainer-bio">Certified functional trainer. Passionate about metabolic conditioning, kettlebells, and endurance programming.</p>
+                    </div>
+                </div>
+
+                <!-- Trainer 3 -->
+                <div class="trainer-card">
+                    <div class="trainer-img-box">
+                        <img src="./assets/trainer-barbell-curl.jpg" alt="Suraj Pardeshi - SRA Gym Trainer" class="trainer-img">
+                        <div class="trainer-socials">
+                            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                        </div>
+                    </div>
+                    <div class="trainer-info">
+                        <h3 class="trainer-name text-white">Suraj Pardeshi</h3>
+                        <span class="trainer-role gold-text">Bodybuilding & Dietitian</span>
+                        <p class="trainer-bio">Specialist in physique design and sports nutrition. Translates macro-nutrients into rapid hypertrophy.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="diagonal-divider-bottom"></div>
+    </section>
+
+    <!-- Membership Plans Section -->
+    <section class="pricing-section scroll-reveal" id="pricing">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="section-subtitle gold-text">MEMBERSHIPS</span>
+                <h2 class="section-title text-white">PRICING PACKAGES</h2>
+                <div class="accent-underline center"></div>
+                <p class="section-desc max-w-600">Choose the commit duration that fits your schedule. No signup fees, no hidden billing.</p>
+            </div>
+
+            <div class="pricing-grid">
+                <!-- Plan 1 -->
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3 class="plan-name text-white">MONTHLY</h3>
+                        <div class="plan-price"><span class="currency">₹</span>1,500<span class="duration">/mo</span></div>
+                    </div>
+                    <div class="pricing-body">
+                        <ul class="plan-features">
+                            <li><i class="fa-solid fa-circle-check gold-text"></i> Full Access to Saswad & Undri</li>
+                            <li><i class="fa-solid fa-circle-check gold-text"></i> Modern Gym Equipment</li>
+                            <li><i class="fa-solid fa-circle-check gold-text"></i> Locker Room & Shower Access</li>
+                            <li><i class="fa-solid fa-circle-check gold-text"></i> General Gym Orientation</li>
+                            <li class="disabled"><i class="fa-solid fa-circle-xmark"></i> 1-on-1 Nutrition Coaching</li>
+                            <li class="disabled"><i class="fa-solid fa-circle-xmark"></i> Monthly Fitness Assessment</li>
+                        </ul>
+                        <div class="pricing-footer">
+                            <a href="#contact" class="btn btn-outline btn-full select-plan-btn" data-plan="Monthly Plan - ₹1,500">START TRIAL</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Plan 2 (Most Popular) -->
+                <div class="pricing-card popular">
+                    <div class="popular-ribbon">MOST POPULAR</div>
+                    <div class="pricing-header">
+                        <h3 class="plan-name gold-text">ANNUAL</h3>
+                        <div class="plan-price"><span class="currency">₹</span>12,000<span class="duration">/year</span></div>
+                        <p class="plan-discount-label">Equivalent to just ₹1,000/month</p>
+                    </div>
+                    <div class="pricing-body">
+                        <ul class="plan-features">
+                            <li><i class="fa-solid fa-circle-check gold-text"></i> Full Access to Saswad & Undri</li>
+                            <li><i class="fa-solid fa-circle-check gold-text"></i> Modern Gym Equipment</li>
+                            <li><i class="fa-solid fa-circle-check gold-text"></i> Locker Room & Shower Access</li>
+                            <li><i class="fa-solid fa-circle-check gold-text"></i> 4x Personal Coaching sessions</li>
+                            <li><i class="fa-solid fa-circle-check gold-text"></i> Complete Nutrition & Diet Profiling</li>
+                            <li><i class="fa-solid fa-circle-check gold-text"></i> Monthly Progress Tracker & Assessment</li>
+                        </ul>
+                        <div class="pricing-footer">
+                            <a href="#contact" class="btn btn-gold btn-full select-plan-btn" data-plan="Annual Plan - ₹12,000">GET ACCESS NOW</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Plan 3 -->
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3 class="plan-name text-white">QUARTERLY</h3>
+                        <div class="plan-price"><span class="currency">₹</span>4,000<span class="duration">/3 mos</span></div>
+                        <p class="plan-discount-label">Equivalent to ₹1,333/month</p>
+                    </div>
+                    <div class="pricing-body">
+                        <ul class="plan-features">
+                            <li><i class="fa-solid fa-circle-check gold-text"></i> Full Access to Saswad & Undri</li>
+                            <li><i class="fa-solid fa-circle-check gold-text"></i> Modern Gym Equipment</li>
+                            <li><i class="fa-solid fa-circle-check gold-text"></i> Locker Room & Shower Access</li>
+                            <li><i class="fa-solid fa-circle-check gold-text"></i> 1x Trainer Orientation</li>
+                            <li><i class="fa-solid fa-circle-check gold-text"></i> Nutrition Framework Guide</li>
+                            <li class="disabled"><i class="fa-solid fa-circle-xmark"></i> Monthly Fitness Assessment</li>
+                        </ul>
+                        <div class="pricing-footer">
+                            <a href="#contact" class="btn btn-outline btn-full select-plan-btn" data-plan="Quarterly Plan - ₹4,000">START TRAINING</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery / Transformations Section -->
+    <section class="gallery-section scroll-reveal" id="gallery">
+        <div class="diagonal-divider-top"></div>
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="section-subtitle gold-text">OUR WORK</span>
+                <h2 class="section-title text-white">THE IRON ROOM IN ACTION</h2>
+                <div class="accent-underline center"></div>
+                <p class="section-desc max-w-600">Visual proof of the dedication. Take a tour of our workout floors, equipment collections, and heavy lifting zones.</p>
+            </div>
+
+            <div class="gallery-tabs">
+                <button class="gallery-tab-btn active" data-filter="all">ALL PHOTOS</button>
+                <button class="gallery-tab-btn" data-filter="floors">GYM FLOOR</button>
+                <button class="gallery-tab-btn" data-filter="action">LIFTING SESSIONS</button>
+            </div>
+
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- Item 1 -->
+                <div class="gallery-item floors">
+                    <img src="./assets/gym-cardio-zone.jpg" alt="SRA Gym Cardio & Leg Press Zone" class="gallery-img">
+                    <div class="gallery-hover-overlay">
+                        <span class="gallery-zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                        <h4 class="gallery-img-title">Cardio & Leg Press Zone</h4>
+                    </div>
+                </div>
+                <!-- Item 2 -->
+                <div class="gallery-item action">
+                    <img src="./assets/trainer-battle-ropes.jpg" alt="Battle Ropes Training at SRA Gym" class="gallery-img">
+                    <div class="gallery-hover-overlay">
+                        <span class="gallery-zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                        <h4 class="gallery-img-title">Battle Ropes</h4>
+                    </div>
+                </div>
+                <!-- Item 3 -->
+                <div class="gallery-item floors">
+                    <img src="./assets/gym-power-rack.jpg" alt="SRA Gym Power Rack & Smith Machine" class="gallery-img">
+                    <div class="gallery-hover-overlay">
+                        <span class="gallery-zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                        <h4 class="gallery-img-title">Power Rack Station</h4>
+                    </div>
+                </div>
+                <!-- Item 4 -->
+                <div class="gallery-item action">
+                    <img src="./assets/gym-trainer-collage.png" alt="SRA Gym Trainer Action Shots" class="gallery-img">
+                    <div class="gallery-hover-overlay">
+                        <span class="gallery-zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                        <h4 class="gallery-img-title">Training Sessions</h4>
+                    </div>
+                </div>
+                <!-- Item 5 -->
+                <div class="gallery-item floors">
+                    <img src="./assets/gym-cable-machine.jpg" alt="SRA Gym Cable Machine & Equipment" class="gallery-img">
+                    <div class="gallery-hover-overlay">
+                        <span class="gallery-zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                        <h4 class="gallery-img-title">Cable Machine Area</h4>
+                    </div>
+                </div>
+                <!-- Item 6 -->
+                <div class="gallery-item action">
+                    <img src="./assets/gym-reception.jpg" alt="SRA Fitness Reception & Owner" class="gallery-img">
+                    <div class="gallery-hover-overlay">
+                        <span class="gallery-zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                        <h4 class="gallery-img-title">SRA Fitness Welcome</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Lightbox Modal for Gallery -->
+        <div class="lightbox-modal" id="lightboxModal">
+            <span class="lightbox-close" id="lightboxClose">&times;</span>
+            <img class="lightbox-content" id="lightboxImg" alt="Enlarged gallery view">
+            <div class="lightbox-caption" id="lightboxCaption"></div>
+        </div>
+        <div class="diagonal-divider-bottom"></div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section scroll-reveal" id="testimonials">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="section-subtitle gold-text">SUCCESS STORIES</span>
+                <h2 class="section-title text-white">WHAT SRA ATHLETES SAY</h2>
+                <div class="accent-underline center"></div>
+                <p class="section-desc max-w-600">Hear directly from the members who put in the daily sweat at SRA Gym Saswad and Undri.</p>
+            </div>
+
+            <!-- Testimonials Carousel -->
+            <div class="carousel-container">
+                <div class="testimonials-track" id="testimonialsTrack">
+                    <!-- Slide 1 -->
+                    <div class="testimonial-card">
+                        <div class="stars-box">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"SRA Gym Saswad is a beast! The equipment is premium and always maintained. The coaches, especially Rohan, helped me correct my squad form. Put on 6kg muscle in 6 months."</p>
+                        <div class="client-info">
+                            <div class="client-meta">
+                                <h4 class="client-name text-white">Rahul Deshmukh</h4>
+                                <span class="client-sub gold-text">Saswad Branch Member</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2 -->
+                    <div class="testimonial-card">
+                        <div class="stars-box">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"Undri branch has an insane CrossFit community. The trainers push you to your absolute limits. Clean facilities, loud music, and amazing atmosphere to train in."</p>
+                        <div class="client-info">
+                            <div class="client-meta">
+                                <h4 class="client-name text-white">Sneha Kulkarni</h4>
+                                <span class="client-sub gold-text">Undri Branch Member</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 3 -->
+                    <div class="testimonial-card">
+                        <div class="stars-box">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                        </div>
+                        <p class="testimonial-text">"I signed up for their Annual Plan. The diet plans are practical and easy to follow. Amit checked my progress weekly. Dropped 12kg and feel stronger than ever."</p>
+                        <div class="client-info">
+                            <div class="client-meta">
+                                <h4 class="client-name text-white">Vikram Shinde</h4>
+                                <span class="client-sub gold-text">Undri Branch Member</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="carousel-nav">
+                    <button class="carousel-btn prev-btn" id="prevBtn" aria-label="Previous Testimonial"><i class="fa-solid fa-arrow-left"></i></button>
+                    <button class="carousel-btn next-btn" id="nextBtn" aria-label="Next Testimonial"><i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+                <div class="carousel-dots" id="carouselDots">
+                    <!-- Dots will be generated dynamically by JS -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer Section -->
+    <footer class="contact-footer scroll-reveal" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Brand & General Info -->
+                <div class="footer-col brand-info">
+                    <div class="footer-logo-box">
+                        <img src="./assets/logo.png" alt="SRA Gym Logo" class="footer-logo">
+                        <span class="footer-logo-text">SRA <span class="gold-text">GYM</span></span>
+                    </div>
+                    <p class="footer-brand-desc">Pune's premium hardcore fitness center. Designed for people who want results, not excuses. Push your boundaries and unleash the beast inside.</p>
+                    
+                    <div class="social-links">
+                        <a href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://whatsapp.com/" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <!-- Locations & Contact Info -->
+                <div class="footer-col contact-info">
+                    <h3 class="footer-title text-white">THE BASES</h3>
+                    <div class="accent-underline"></div>
+                    
+                    <div class="footer-branch-info">
+                        <h4 class="footer-branch-title gold-text">SRA Gym Saswad</h4>
+                        <p><i class="fa-solid fa-map-pin"></i> Near Waghire College, Saswad, Pune</p>
+                        <p><i class="fa-solid fa-phone"></i> +91 98765 43210</p>
+                    </div>
+
+                    <div class="footer-branch-info">
+                        <h4 class="footer-branch-title gold-text">SRA Gym Undri</h4>
+                        <p><i class="fa-solid fa-map-pin"></i> Near Undri Chowk, Undri, Pune</p>
+                        <p><i class="fa-solid fa-phone"></i> +91 98765 43211</p>
+                    </div>
+                </div>
+
+                <!-- Contact Form (Frontend Only) -->
+                <div class="footer-col contact-form-wrapper">
+                    <h3 class="footer-title text-white">GET IN TOUCH</h3>
+                    <div class="accent-underline"></div>
+                    <p class="form-instructions mb-3">Leave your details and our coaches will call you to schedule a free trials trial session.</p>
+                    
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="formName" name="name" class="form-input" placeholder="Your Full Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="formPhone" name="phone" class="form-input" placeholder="Phone Number (10 digits)" pattern="[0-9]{10}" required>
+                        </div>
+                        <div class="form-group">
+                            <select id="formBranch" name="branch" class="form-input" required>
+                                <option value="" disabled selected>Select Preferred Branch</option>
+                                <option value="Saswad">Saswad (Near Waghire College)</option>
+                                <option value="Undri">Undri (Near Undri Chowk)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <select id="formPlan" name="plan" class="form-input">
+                                <option value="" selected>Select Plan Interest (Optional)</option>
+                                <option value="Monthly Plan - ₹1,500">Monthly Plan (₹1,500)</option>
+                                <option value="Quarterly Plan - ₹4,000">Quarterly Plan (₹4,000)</option>
+                                <option value="Annual Plan - ₹12,000">Annual Plan (₹12,000)</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-gold btn-full">SUBMIT REQUEST</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom text-center">
+                <p>&copy; 2026 SRA Gym. All rights reserved. Built for champions in Pune.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Form Response Toast Notification -->
+    <div class="toast-notification" id="toastNotification">
+        <div class="toast-content">
+            <span class="toast-icon"><i class="fa-solid fa-circle-check"></i></span>
+            <div class="toast-text">
+                <h4 class="toast-title">Request Received!</h4>
+                <p class="toast-desc">An SRA coach will contact you within 24 hours.</p>
+            </div>
+            <button class="toast-close" id="toastClose">&times;</button>
+        </div>
+    </div>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
